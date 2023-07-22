@@ -2,7 +2,7 @@
 
 # Cypress-EnchantingTravels Repository
 
-![EnchantingTravels CypressAutomation](https://img.shields.io/badge/Cypress-Automation-green.svg)
+![EnchantingTravels CypressAutomation](https://img.shields.io/badge/EnchantingTravels-CypressAutomation-green.svg)
 
 **Cypress-EnchantingTravels** is a repository dedicated to automated testing of the EnchantingTravels web application using Cypress, a popular end-to-end testing framework for web applications. This repository contains test scripts, utilities, and configurations necessary to run comprehensive tests on the EnchantingTravels application, ensuring its functionality, reliability, and user experience are of the highest quality.
 
